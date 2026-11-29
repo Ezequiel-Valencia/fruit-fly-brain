@@ -16,7 +16,9 @@ dependencies = [
     "autogluon",
     "darts",
     "jax",
-    "matplotlib"
+    "matplotlib",
+    "gcsfs",
+    "torch"
 ]
 
 [project.scripts]
