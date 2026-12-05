@@ -21,6 +21,20 @@ dependencies = [
     "torch"
 ]
 
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "deptry>=0.25.1",
+    "mypy>=2.4.1",
+    "pandas-stubs",
+    "pytest-cov>=7.1.0",
+    "pytest-asyncio",
+    "testcontainers"
+]
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "session"
+
 [project.scripts]
 fruit-fly-brain = "fruit_fly_brain:main"
 
